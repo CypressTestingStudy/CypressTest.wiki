@@ -24,3 +24,6 @@ Según la clasificación anterior, podemos tener operaciones **I/O** de tipo:
 2. > Se envía una notificación una vez que la operación se ha completado. Es entonces cuando la función que procesará la respuesta (callback) se encola para ser ejecutada en algún momento en nuestra aplicación.
 
 Ref: [Javascript Asincrono](https://lemoncode.net/lemoncode-blog/2018/1/29/javascript-asincrono)
+
+Otro Ejemplo: 
+![Example](https://www.toolsqa.com/wp-content/gallery/cypress/2_1-.png)
